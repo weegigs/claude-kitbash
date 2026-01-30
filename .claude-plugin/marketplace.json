@@ -33,7 +33,7 @@
     {
       "name": "workflow",
       "description": "Workflow skills for beads+jj projects with TodoWrite fallback and ByteRover integration",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "author": {
         "name": "Wee Gigs",
         "email": "kevin+claude@weegigs.com"

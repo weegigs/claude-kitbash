@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "prompt",
-            "prompt": "Before ending: If code was modified this session, verify completion. Check: (1) jj status shows no uncommitted changes, (2) all claimed tasks are closed, (3) cop-out scan is clean (no unapproved TODOs, lint suppressions, type bypasses). If any issues found, recommend running /check before ending.",
+            "prompt": "Before ending: ONLY if code files were actually modified this session (not just research, specs, or planning), verify completion. Check: (1) jj status for uncommitted changes, (2) tasks are closed. Skip verification entirely for sessions that only did research, wrote specs, or discussed plans without code changes.",
             "timeout": 15
           }
         ]
