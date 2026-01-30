@@ -18,8 +18,8 @@
         "hooks": [
           {
             "type": "prompt",
-            "prompt": "Before ending: If discoveries were made during this session (bug investigations, architectural insights, format specifications, non-obvious lessons), consider curating them with `brv curate`. Only curate if something genuinely worth preserving was learned. Skip if work was routine.",
-            "timeout": 10
+            "prompt": "Evaluate if this session produced discoveries worth curating to ByteRover.\n\nWorth curating (if brv available):\n- Bug investigations with non-obvious root causes\n- Architectural insights or decisions\n- Format specifications discovered\n- Non-obvious lessons learned\n\nSkip if:\n- Work was routine implementation\n- No significant discoveries made\n- Session was research/planning only\n\nRespond with ONLY valid JSON:\n\n{\"decision\": \"approve\"}\n\nOR\n\n{\"decision\": \"approve\", \"reminder\": \"Consider running: brv curate '<discovery>' -f <relevant-file>\"}",
+            "timeout": 30000
           }
         ]
       }

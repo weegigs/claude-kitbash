@@ -7,8 +7,8 @@
         "hooks": [
           {
             "type": "prompt",
-            "prompt": "Before ending: ONLY if code files were actually modified this session (not just research, specs, or planning), verify completion. Check: (1) jj status for uncommitted changes, (2) tasks are closed. Skip verification entirely for sessions that only did research, wrote specs, or discussed plans without code changes.",
-            "timeout": 15
+            "prompt": "Evaluate if this session needs completion verification.\n\nVerify ONLY if code files were actually modified (not research, specs, or planning).\n\nIf code was modified, check:\n1. jj status - any uncommitted changes?\n2. Tasks - are they closed/updated?\n\nSkip verification entirely for sessions that:\n- Only did research or exploration\n- Wrote specs or plans without code changes\n- Were discussion/Q&A only\n\nRespond with ONLY valid JSON:\n\n{\"decision\": \"approve\"}\n\nOR\n\n{\"decision\": \"block\", \"reason\": \"Uncommitted changes found. Run jj status and commit before ending.\"}",
+            "timeout": 30000
           }
         ]
       }

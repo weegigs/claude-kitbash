@@ -32,8 +32,8 @@
     },
     {
       "name": "workflow",
-      "description": "Workflow skills for beads+jj projects with TodoWrite fallback and ByteRover integration",
-      "version": "1.8.1",
+      "description": "Workflow skills for beads+jj projects with parallel execution and ByteRover integration",
+      "version": "1.9.0",
       "author": {
         "name": "Wee Gigs",
         "email": "kevin+claude@weegigs.com"
@@ -65,8 +65,8 @@
     },
     {
       "name": "agent-os",
-      "description": "Standards discovery, spec planning, triage, and product documentation for AI-assisted development",
-      "version": "1.6.0",
+      "description": "Standards discovery, spec planning, triage, orchestration, and product documentation for AI-assisted development",
+      "version": "1.7.0",
       "author": {
         "name": "Wee Gigs",
         "email": "kevin+claude@weegigs.com"
@@ -99,7 +99,7 @@
     {
       "name": "byterover",
       "description": "ByteRover project knowledge curation and querying",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Wee Gigs",
         "email": "kevin+claude@weegigs.com"

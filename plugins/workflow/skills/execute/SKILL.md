@@ -7,6 +7,22 @@ description: Execute an existing plan aggressively with minimal interruption. Us
 
 Aggressive execution mode. Find plan, work through tasks, minimize interruptions.
 
+## Execution Mode Selection
+
+On invocation, detect task count and complexity:
+
+```
+Count tasks in plan
+    ↓
+If 3+ tasks OR any task is M+ complexity:
+    → Delegate to /orchestrate (parallel mode)
+Else:
+    → Execute directly (sequential mode below)
+```
+
+**Parallel mode**: Master coordinates, workers implement in isolated workspaces.
+**Sequential mode**: Master implements directly (current behavior).
+
 ## Mindset
 
 See [references/mindset.md](references/mindset.md) for the "hard-nosed perfectionist" philosophy.
@@ -17,7 +33,7 @@ See [references/mindset.md](references/mindset.md) for the "hard-nosed perfectio
 - Scope is sacred — only user can reduce it
 - Done means done — partial completion is not completion
 
-## Mode: Ultrawork
+## Mode: Ultrawork (Sequential)
 
 - Execute in dependency order, never skip ahead
 - Parallelize independent work where possible
@@ -59,6 +75,20 @@ command -v brv &> /dev/null && [ -d ".brv" ] && echo "byterover" || echo "none"
 3. **Load context**:
    - Read TodoWrite for structure
    - Note parent epic — new tasks belong to it
+
+4. **Check for orchestration mode**:
+   - Count total tasks in plan
+   - Assess complexity of largest task
+
+   **Delegate to `/orchestrate` if:**
+   - 3+ tasks in plan, OR
+   - Any task rated M (medium) complexity or higher, OR
+   - Plan explicitly includes parallel batches
+
+   **Continue with sequential execution if:**
+   - 1-2 simple tasks
+   - User explicitly requested sequential
+   - Tooling unavailable (no jj, beads, or claude CLI)
 
 ### Phase 2: Assess State
 
@@ -192,3 +222,11 @@ See [references/cop-outs.md](references/cop-outs.md) for patterns to avoid.
 | Add task | `bd create --parent=<epic>` | Add to TodoWrite |
 | Commit | `jj split -m "msg" .` | Same |
 | Full verify | `/check` | Same |
+
+## See Also
+
+- `/kick-off` — Create execution plan (generates parallel batches)
+- `/orchestrate` — Parallel execution with worker agents
+- `/check` — Verification at checkpoints
+- `/spawn-worker` — Spawn individual workers
+- `/next` — Find next task when resuming

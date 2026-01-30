@@ -101,44 +101,63 @@ command -v brv &> /dev/null && [ -d ".brv" ] && echo "byterover" || echo "none"
    - Insert checkpoint tasks at phase boundaries
    - Add final task: "Final checkpoint: Full workflow verification"
 
-8. **Generate execution plan**:
+9. **Generate execution plan**:
    - Ordered subtask list with checkpoints
    - Files likely modified per phase
    - Testing approach
    - Risks or blockers
 
-**Example structure:**
+### Phase 3: Parallel Decomposition
+
+10. **Analyze task independence**:
+    - Which tasks can run simultaneously?
+    - Which require outputs from others?
+    - Flag tasks needing master coordination (blocking decisions, user input)
+
+11. **Group into parallel batches**:
+    - Tasks with no unmet dependencies form a batch
+    - Each batch runs concurrently, then next batch starts
+    - Maximum 3 workers per batch (system limit)
+
+12. **Document execution plan**:
+
+**Example structure (parallel-aware):**
 ```
-Phase 1: Data Layer
+Batch 1 (parallel):
   - [EPIC/1] Add migration
   - [EPIC/2] Implement repository
-  - [EPIC/✓] Checkpoint: Verify data layer
+  → Checkpoint after batch
 
-Phase 2: Business Logic
-  - [EPIC/3] Add validation service
-  - [EPIC/4] Implement commands
-  - [EPIC/✓] Checkpoint: Verify business logic
+Batch 2 (parallel):
+  - [EPIC/3] Add validation service (depends: 1,2)
+  - [EPIC/4] Implement commands (depends: 1,2)
+  → Checkpoint after batch
 
-Phase 3: Integration
-  - [EPIC/5] Wire up components
-  - [EPIC/✓] Final checkpoint
+Batch 3 (sequential - master coordination needed):
+  - [EPIC/5] Wire up components (depends: 3,4)
+  → Final checkpoint
 ```
 
-### Phase 3: Handoff
+**Dependency notation:**
+- `depends: X,Y` — blocked until X and Y complete
+- `master:` — requires master coordination (not delegated)
+- `parallel:` — can run alongside other tasks in same batch
 
-9. **Present plan**:
-   - Summary of requirement as understood
-   - Task IDs (beads) or TodoWrite items
-   - Execution order
-   - Remaining uncertainties
+### Phase 4: Handoff
 
-10. **Save to TodoWrite**:
+13. **Present plan**:
+    - Summary of requirement as understood
+    - Task IDs (beads) or TodoWrite items
+    - Parallel batch structure
+    - Remaining uncertainties
+
+14. **Save to TodoWrite**:
     - Full plan for agent continuity
     - Enables `/execute` to find and resume
 
-11. **On approval**, remind user:
-    - Run `/execute` to begin
-    - Or start manually with first task
+15. **On approval**, remind user:
+    - Run `/execute` to begin implementation
+    - For 3+ tasks: `/orchestrate` will be auto-invoked for parallel execution
 
 ## Completion Checklist
 
@@ -152,12 +171,15 @@ Phase 3: Integration
 - [ ] Created subtasks with acceptance criteria
 - [ ] Added dependencies/ordering
 - [ ] Inserted checkpoint tasks
-- [ ] Plan summary prepared
+- [ ] Analyzed task independence
+- [ ] Grouped into parallel batches
+- [ ] Plan summary with batch structure prepared
 - [ ] Saved to TodoWrite
 
 ## See Also
 
-- `/execute` — Execute the plan after approval
+- `/execute` — Execute the plan after approval (auto-delegates to /orchestrate for 3+ tasks)
+- `/orchestrate` — Parallel execution coordination
 - `/next` — Find next task when resuming
 - `/check` — Verification at checkpoints
 - `/standards-inject` — Inject relevant coding standards (agent-os)

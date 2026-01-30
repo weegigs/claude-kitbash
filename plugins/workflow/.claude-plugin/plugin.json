@@ -1,7 +1,7 @@
 {
   "name": "workflow",
-  "version": "1.8.1",
-  "description": "Workflow skills for beads+jj projects with TodoWrite fallback and ByteRover integration",
+  "version": "1.9.0",
+  "description": "Workflow skills for beads+jj projects with parallel execution and ByteRover integration",
   "author": {
     "name": "Wee Gigs",
     "email": "kevin+claude@weegigs.com"
