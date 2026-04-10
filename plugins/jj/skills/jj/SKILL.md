@@ -90,3 +90,4 @@ Individual command skills:
 - `diff.md` - Compare changes
 - `log.md` - View history
 - `split.md` - Create commits (the jj way)
+- `worktrees.md` - Git worktree interop for Superset parallel workspaces

@@ -2,6 +2,23 @@
 
 All notable changes to Claude Kitbash are documented in this file.
 
+## [1.14.0] - 2026-04-10
+
+### jj v1.2.0
+- Added `worktrees.md` reference covering git worktree interop for parallel workspace tools (e.g., Superset)
+- Documented colocated jj+git auto-export behavior and the `jj git import` round-trip
+- Listed allowed git worktree commands and main-workspace vs worktree agent context
+
+### mise v1.1.0
+- Switched all example commands in `SKILL.md`, `exec.md`, `run.md`, `tools.md`, and `use.md` from npm to bun
+- Added Bun to the tools reference and example `mise.toml`
+- Updated anti-pattern table and troubleshooting examples to bun-first workflow
+
+### ui-kit v0.1.0 (new plugin)
+- Added `frontend-design` skill — fork of Anthropic's frontend-design skill under Apache 2.0 with attribution
+- Structured DO/DON'T rules for typography, color, motion, spatial composition, and backgrounds
+- Seven reference documents: typography, color-and-contrast, motion-design, spatial-design, interaction-design, responsive-design, ux-writing
+
 ## [1.11.4] - 2026-01-28
 
 ### code-quality v1.5.4

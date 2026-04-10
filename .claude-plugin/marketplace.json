@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "kitbash",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "description": "Claude Code plugins for workflows, version control, issue tracking, and code quality",
   "owner": {
     "name": "Wee Gigs Pty Ltd",
@@ -22,7 +22,7 @@
     {
       "name": "jj",
       "description": "Jujutsu version control skills with anti-pattern prevention",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": {
         "name": "Wee Gigs",
         "email": "kevin+claude@weegigs.com"
@@ -77,12 +77,23 @@
     {
       "name": "mise",
       "description": "Mise development environment management skills",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Wee Gigs",
         "email": "kevin+claude@weegigs.com"
       },
       "source": "./plugins/mise",
+      "category": "development"
+    },
+    {
+      "name": "ui-kit",
+      "description": "Frontend and UI design skills with structured DO/DON'T rules and reference material for typography, color, motion, spatial composition, interaction, responsive design, and UX writing",
+      "version": "0.1.0",
+      "author": {
+        "name": "Wee Gigs",
+        "email": "kevin+claude@weegigs.com"
+      },
+      "source": "./plugins/ui-kit",
       "category": "development"
     },
     {
