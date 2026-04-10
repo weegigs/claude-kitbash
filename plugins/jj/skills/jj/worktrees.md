@@ -29,7 +29,7 @@ jj git import    # Pull worktree commits into jj's view
 
 ## Agent Context
 
-- **Main workspace** (`/Users/kevin/Projects/weegigs/ars-militaria/`) — has `.jj/`, use jj commands
+- **Main workspace** (your project root with `.jj/`) — use jj commands
 - **Superset worktrees** — git-only directories (no `.jj/`), agents there use git commands
 
 An agent can detect which context it's in by checking for `.jj/` in the repo root.
