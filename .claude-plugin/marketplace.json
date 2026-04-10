@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "kitbash",
-  "version": "1.14.0",
+  "version": "1.15.0",
   "description": "Claude Code plugins for workflows, version control, issue tracking, and code quality",
   "owner": {
     "name": "Wee Gigs Pty Ltd",
@@ -94,6 +94,17 @@
         "email": "kevin+claude@weegigs.com"
       },
       "source": "./plugins/ui-kit",
+      "category": "development"
+    },
+    {
+      "name": "experimental",
+      "description": "Experimental design and UX editing skills: amplify, clarify, polish, critique, delight, distill, harden, humanize, and more. Still evolving — names, scope, and behavior may change.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Wee Gigs",
+        "email": "kevin+claude@weegigs.com"
+      },
+      "source": "./plugins/experimental",
       "category": "development"
     },
     {

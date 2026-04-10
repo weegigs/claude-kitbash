@@ -2,6 +2,13 @@
 
 All notable changes to Claude Kitbash are documented in this file.
 
+## [1.15.0] - 2026-04-10
+
+### experimental v0.1.0 (new plugin)
+- Added 19 experimental design and UX editing skills: adapt, animate, audit, bolder, clarify, colorize, critique, delight, distill, extract, harden, humanize, normalize, onboard, optimize, polish, quieter, teach-impeccable, triage
+- Plugin marked experimental — skill names, scopes, and behaviors may change
+- Focuses on refining/editing existing interfaces rather than generating new ones (complements ui-kit)
+
 ## [1.14.0] - 2026-04-10
 
 ### jj v1.2.0
