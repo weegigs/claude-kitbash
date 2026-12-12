@@ -1,9 +1,0 @@
-{
-  "name": "agent-os",
-  "version": "1.7.0",
-  "description": "Standards discovery, spec planning, triage, orchestration, and product documentation for AI-assisted development",
-  "author": {
-    "name": "Wee Gigs",
-    "email": "kevin+claude@weegigs.com"
-  }
-}

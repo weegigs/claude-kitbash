@@ -1,46 +1,13 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "kitbash",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "description": "Claude Code plugins for workflows, version control, issue tracking, and code quality",
   "owner": {
     "name": "Wee Gigs Pty Ltd",
     "email": "kevin+claude@weegigs.com"
   },
   "plugins": [
-    {
-      "name": "beads",
-      "description": "Beads issue tracking skills",
-      "version": "1.0.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/beads",
-      "category": "productivity"
-    },
-    {
-      "name": "jj",
-      "description": "Jujutsu version control skills with anti-pattern prevention",
-      "version": "1.2.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/jj",
-      "category": "development"
-    },
-    {
-      "name": "workflow",
-      "description": "Workflow skills for beads+jj projects with parallel execution and ByteRover integration",
-      "version": "1.9.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/workflow",
-      "category": "productivity"
-    },
     {
       "name": "code-quality",
       "description": "Code quality agents, principles, language skills, and review commands",
@@ -53,61 +20,6 @@
       "category": "development"
     },
     {
-      "name": "convex",
-      "description": "Convex backend development guidelines and best practices",
-      "version": "1.0.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/convex",
-      "category": "development"
-    },
-    {
-      "name": "agent-os",
-      "description": "Standards discovery, spec planning, triage, orchestration, and product documentation for AI-assisted development",
-      "version": "1.7.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/agent-os",
-      "category": "productivity"
-    },
-    {
-      "name": "mise",
-      "description": "Mise development environment management skills",
-      "version": "1.1.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/mise",
-      "category": "development"
-    },
-    {
-      "name": "ui-kit",
-      "description": "Frontend and UI design skills with structured DO/DON'T rules and reference material for typography, color, motion, spatial composition, interaction, responsive design, and UX writing",
-      "version": "0.1.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/ui-kit",
-      "category": "development"
-    },
-    {
-      "name": "experimental",
-      "description": "Experimental design and UX editing skills: amplify, clarify, polish, critique, delight, distill, harden, humanize, and more. Still evolving — names, scope, and behavior may change.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/experimental",
-      "category": "development"
-    },
-    {
       "name": "search",
       "description": "Search and research enhancement skills with date validation guards",
       "version": "1.1.1",
@@ -116,17 +28,6 @@
         "email": "kevin+claude@weegigs.com"
       },
       "source": "./plugins/search",
-      "category": "productivity"
-    },
-    {
-      "name": "byterover",
-      "description": "ByteRover project knowledge curation and querying",
-      "version": "1.0.1",
-      "author": {
-        "name": "Wee Gigs",
-        "email": "kevin+claude@weegigs.com"
-      },
-      "source": "./plugins/byterover",
       "category": "productivity"
     }
   ]

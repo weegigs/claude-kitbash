@@ -2,6 +2,11 @@
 
 All notable changes to Claude Kitbash are documented in this file.
 
+
+## [1.16.0] - 2026-12-12
+
+- Removed the beads, jj, workflow, convex, agent-os, mise, ui-kit, experimental and byterover plugins, which nothing used; kept code-quality and search.
+
 ## [1.15.0] - 2026-04-10
 
 ### experimental v0.1.0 (new plugin)

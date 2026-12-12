@@ -1,9 +1,0 @@
-{
-  "name": "workflow",
-  "version": "1.9.0",
-  "description": "Workflow skills for beads+jj projects with parallel execution and ByteRover integration",
-  "author": {
-    "name": "Wee Gigs",
-    "email": "kevin+claude@weegigs.com"
-  }
-}
